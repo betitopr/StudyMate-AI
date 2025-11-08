@@ -1,0 +1,6 @@
+@StudyMate_AI_HostAddress = http://localhost:5002
+
+GET {{StudyMate_AI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
